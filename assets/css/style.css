@@ -12208,5 +12208,14 @@ fieldset:disabled .btn {
   align-items: end;
   flex-direction: column;
 }
+.revesecard .services__content p {
+text-align: end;
+}
+.btn-wrapper{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: space-between;
+}
 
 /*# sourceMappingURL=style.css.map */
